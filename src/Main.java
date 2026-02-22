@@ -18,12 +18,11 @@ public class Main {
         //Show all students in arraylist
         service.showAllStudents();
 //
-         //Find student from arrayList
+        //Find student from arrayList
         System.out.println(service.studentFindById(101).getInfo());
 
         //Delete student from arrayList
         service.deleteStudentById(102);
         service.showAllStudents();
-
     }
 }
